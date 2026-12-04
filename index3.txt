@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>อบรม (ราชทัณฑ์)</title>
+    <title>สกร.ระดับอำเภอเมืองบึงกาฬ</title>
     <link rel="apple-touch-icon" sizes="180x180" href="logo10.png">
     <link rel="icon" type="image/png" href="logo.png">
     <meta charset="UTF-8">
@@ -12,6 +12,6 @@
     </style>
 </head>
 <body>
-    <iframe src="https://script.google.com/macros/s/AKfycbzymGrfr8EuNQlR2m1MzhUGin_C4rGYhusZf-UIXvpzLOJM2gtsFg9T4DQ2xxtP07JW/exec"></iframe>
+    <iframe src="https://script.google.com/macros/s/AKfycbxh8lK0quLdKsAET-RbYBkN7HRugp1I7YQ9C7DN5tU1OGQ0LcZLGhbWNNJ1oMotHJo/exec"></iframe>
 </body>
 </html>
